@@ -128,7 +128,6 @@ The included `test_reviews_50.csv` contains 50 sample reviews from various India
 - **Source**: Platform (Swiggy, Zomato, Google, Dineout, TripAdvisor)
 
 ## Limitations
-[text](README1.MD)
 - Works best with English text
 - Sarcasm and irony may be misclassified
 - Domain keywords are tuned for Indian restaurant context
