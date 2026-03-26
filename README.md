@@ -43,8 +43,8 @@ The analyzer works in two stages:
    ```
 
 4. **Classification Thresholds**:
-   - >= 0.2  → **Positive**
-   - <= -0.2 → **Negative**
+   - score >= 0.2  → **Positive**
+   - score <= -0.2 → **Negative**
    - Otherwise → **Neutral**
 
 ## Installation
