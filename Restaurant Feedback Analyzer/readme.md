@@ -39,7 +39,7 @@ The analyzer works in two stages:
 
 3. **Adjusted Score Calculation**:
    ```
-   adjusted_score = compound + (0.12 × positive_hits) - (0.12 × negative_hits) - (0.05 × neutral_hits)
+   adjusted_score = compound + (0.2 × positive_hits) - (0.2 × negative_hits) - (0.05 × neutral_hits)
    ```
 
 4. **Classification Thresholds**:
